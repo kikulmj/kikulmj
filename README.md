@@ -13,7 +13,6 @@
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Omarchy-1c1b19?style=flat-square" alt="Omarchy" />
 
-<img src="https://streak-stats.demolab.com/?user=kikulmj&hide_border=true&background=FAF9F5&ring=D97757&fire=D97757&currStreakLabel=D97757&sideLabels=44423c&dates=8a8578&currStreakNum=1c1b19&sideNums=1c1b19" alt="streak" />
 
 </div>
 
