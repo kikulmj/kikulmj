@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FAF9F5,50:F0D9CE,100:D97757&height=140&section=header&text=Kiku&fontSize=52&fontColor=1c1b19&fontAlignY=38&desc=Linux%20%2F%20AI%20agents%20%2F%20small%20tools&descAlignY=62&descSize=15" alt="header" />
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=D97757&center=true&vCenter=true&width=460&lines=Hi%2C+I%27m+Kiku;Linux+%2F+AI+agents+by+night;Building+small+tools+for+myself" alt="typing" />
@@ -26,3 +28,4 @@
 - 🌐 个人网站：https://kikulmj.github.io
 - ✉️ kiunow6@gmail.com
 - 🤖 Pax · personal agent
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,50:F0D9CE,100:FAF9F5&height=90&section=footer" alt="footer" />
