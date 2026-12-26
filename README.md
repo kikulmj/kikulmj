@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kikulmj/kikulmj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=D97757&center=true&vCenter=true&width=460&lines=Hi%2C+I%27m+Kiku;Linux+%2F+AI+agents+by+night;Building+small+tools+for+myself" alt="typing" />
 
-Here are some ideas to get you started:
+中南民族大学 · 数据科学 · 武汉
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+数据科学与大数据技术在读，对机器学习、AI Agent 与全栈开发感兴趣，平时喜欢琢磨本地模型、工具链与一些技术实验。
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Omarchy-1c1b19?style=flat-square" alt="Omarchy" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=kikulmj&show_icons=true&hide_border=true&title_color=d97757&icon_color=d97757&text_color=44423c&bg_color=00000000" alt="stats" />
+
+</div>
+
+## 项目
+
+- **dler** — 给 yt-dlp 做的 Codex 风格 TUI/CLI，面向 Omarchy，Python
+- **dsh-jupyter** — DeepSeek Harness 的 notebook 工作台插件，已发 npm
+- **hohhot-temp-data-analysis** — 呼和浩特气温数据清洗、统计与可视化
+
+## 找到我
+
+- 🌐 个人网站：https://kikulmj.github.io
+- ✉️ kiunow6@gmail.com
+- 🤖 Pax · personal agent
