@@ -24,7 +24,9 @@
 
 ## 找到我
 
-- 🌐 个人网站：https://kikulmj.github.io
-- ✉️ kiunow6@gmail.com
-- 🤖 Pax · personal agent
+| | |
+|---|---|
+| 🌐 个人网站 | https://kikulmj.github.io |
+| ✉️ 邮箱 | kiunow6@gmail.com |
+| 🤖 Pax（personal agent） | pax-8365@muse.ai |
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,50:F0D9CE,100:FAF9F5&height=90&section=footer" alt="footer" />
